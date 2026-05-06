@@ -1,0 +1,2 @@
+insert into user_details(id, name) values(1,"saumya");
+insert into user_details(id, name) values(2,"aditya");

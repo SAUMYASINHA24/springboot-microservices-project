@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workingSetManager>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1772101917328_0" label="Java Main Sources" name="Java Main Sources"/>
+<workingSet editPageId="org.eclipse.jdt.internal.ui.DynamicSourcesWorkingSet" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1772101917344_1" label="Java Test Sources" name="Java Test Sources"/>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1773069786163_3" label="learn-spring-framework" name="learn-spring-framework">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/learn-spring-framework" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1773329426298_4" label="learn-springboot-framework" name="learn-springboot-framework">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/learn-springboot-framework" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1773467948458_5" label="restful-web-services" name="restful-web-services">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/restful-web-services" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777231925561_6" label="limits-service" name="limits-service">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/limits-service" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777236438851_7" label="spring-cloud-config-server" name="spring-cloud-config-server">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/spring-cloud-config-server" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777391573523_8" label="currency-exchange" name="currency-exchange">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/currency-exchange" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777407536707_9" label="currency-coversion" name="currency-coversion">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/currency-coversion" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777461094167_10" label="naming-server" name="naming-server">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/naming-server" type="4"/>
+</workingSet>
+<workingSet editPageId="org.eclipse.ui.resourceWorkingSetPage" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1777926328712_11" label="api-gateway" name="api-gateway">
+<item factoryID="org.eclipse.ui.internal.model.ResourceFactory" path="/api-gateway" type="4"/>
+</workingSet>
+<workingSet aggregate="true" factoryID="org.eclipse.ui.internal.WorkingSetFactory" id="1772101918147_2" label="Window Working Set" name="Aggregate for window 1772101918147"/>
+</workingSetManager>

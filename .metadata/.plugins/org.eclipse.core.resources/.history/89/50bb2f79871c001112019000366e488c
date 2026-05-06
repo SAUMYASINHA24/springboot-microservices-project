@@ -1,0 +1,13 @@
+package com.in28minutes.spring.learn_spring_framework.enterprise.example.business;
+@Component
+public class BusinessLayer{
+	
+	@Autowired
+	private DataLayer dataLayer;
+	public int calculateSum()
+	{
+		List<Integer>originalData = dataLayer.getData();
+		return originalData.stream().reduce(Integer::sum).get();
+	}
+}
+

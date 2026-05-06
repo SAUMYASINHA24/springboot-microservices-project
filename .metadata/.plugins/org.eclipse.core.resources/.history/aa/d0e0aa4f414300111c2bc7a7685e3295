@@ -1,0 +1,5 @@
+package com.in28minutes.currency_coversion.entity;
+
+public class CurrencyConversion {
+
+}

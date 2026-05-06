@@ -1,0 +1,5 @@
+package com.in28minutes.limits_service.configuration;
+
+public class Configuration {
+
+}

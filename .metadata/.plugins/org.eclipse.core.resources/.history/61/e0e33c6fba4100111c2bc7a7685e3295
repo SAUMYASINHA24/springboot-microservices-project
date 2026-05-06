@@ -1,0 +1,4 @@
+spring.application.name=second-limits
+spring.config.import=optional:configserver:http://localhost:8888
+limits-service.minimum=3
+limits-service.maximum=800

@@ -1,0 +1,8 @@
+package com.in28minutes.currency_coversion.feign;
+
+import org.springframework.cloud.openfeign.FeignClient;
+
+@FeignClient(name = "currency-exchange")
+public interface CurrencyConversionFeign {
+
+}

@@ -1,0 +1,2 @@
+insert into user_details(id, name,birthDate) values(1,"saumya","24-11-1998");
+insert into user_details(id, name,birthDate) values(2,"aditya","07-07-2000");

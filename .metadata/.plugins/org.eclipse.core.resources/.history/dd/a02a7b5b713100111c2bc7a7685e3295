@@ -1,0 +1,2 @@
+insert into user_details(id, name,birth_date) values(1,'saumya',current_date());
+insert into user_details(id, name,birth_date) values(2,'aditya',current_date());
